@@ -6,7 +6,7 @@ branding:
 
 inputs:
   COMPONENT_PATH:
-    description: "The path to the component's index.ts/js. If not provided, the root directory will be used."
+    description: "The path to the directory where you build the component. If not provided, the root directory will be used."
     required: false
   CUSTOMER_ID:
     description: "The ID of the customer with which to associate the component."
